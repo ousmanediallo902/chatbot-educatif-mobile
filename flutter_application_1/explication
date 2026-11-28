@@ -1,0 +1,51 @@
+votre_projet/
+│
+├── lib/
+│    ├── main.dart
+│    ├── screens/
+│    ├── models/
+│    ├── services/
+│    ├── database/
+│    ├── rag/
+│    │    └── rag_service.dart
+│    ├── widgets/
+│    ├── update/
+│    └── utils/
+│
+├── assets/
+│    ├── cours/
+│    │    ├── 
+│    │    └── 
+│    └── qcm/
+│         ├── 
+│         └── 
+│
+└── pubspec.yaml   → déclare les assets
+
+
+android/
+├── app/
+│    └── src/
+│         └── main/
+│              ├── cpp/                    ← vous créez
+│              │    ├── llama.cpp/         ← git clone
+│              │    │    ├── llama.h
+│              │    │    ├── llama.cpp
+│              │    │    └── ...
+│              │    ├── llama_bridge.cpp   ← vous créez
+│              │    └── CMakeLists.txt     ← vous créez
+│              ├── java/
+│              ├── res/
+│              └── AndroidManifest.xml
+├── app/build.gradle    ← à modifier
+└── ...
+FLUTTER (Dart)
+Interface utilisateur uniquement
+      ↓ appel via FFI
+ANDROID NDK (C/C++)
+llama.cpp compilé en .so
+      ↓ charge et exécute
+MODÈLE .gguf
+llama-3.2-1b-instruct-q4_k_m.gguf
+
+je vous partage les architecture de mon memoire

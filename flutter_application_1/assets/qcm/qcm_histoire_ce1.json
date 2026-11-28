@@ -1,0 +1,207 @@
+{
+  "titre"   : "QCM Histoire — CE1",
+  "matiere" : "Histoire",
+  "classe"  : "CE1",
+  "questions" : [
+    {
+      "id"           : 1,
+      "texte"        : "Que signifie le mot « hier » ?",
+      "choix"        : ["Le futur", "Le présent", "Le passé", "L'avenir"],
+      "bonneReponse" : "Le passé",
+      "explication"  : "Hier nous donne une idée du passé, aujourd'hui c'est le présent et demain c'est le futur.",
+      "theme"        : "Le temps",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 2,
+      "texte"        : "Combien de secondes y a-t-il dans une minute ?",
+      "choix"        : ["30", "60", "100", "24"],
+      "bonneReponse" : "60",
+      "explication"  : "Une minute vaut 60 secondes.",
+      "theme"        : "Mesurer le temps",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 3,
+      "texte"        : "Combien de jours y a-t-il dans une semaine ?",
+      "choix"        : ["5", "6", "7", "8"],
+      "bonneReponse" : "7",
+      "explication"  : "Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+      "theme"        : "Mesurer le temps",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 4,
+      "texte"        : "Quand le Sénégal est-il devenu indépendant ?",
+      "choix"        : ["Le 4 avril 1960", "Le 1er janvier 1958", "Le 4 avril 1965", "Le 14 juillet 1960"],
+      "bonneReponse" : "Le 4 avril 1960",
+      "explication"  : "Le Sénégal est devenu indépendant le 4 avril 1960. Le 4 avril est la fête nationale.",
+      "theme"        : "L'indépendance",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 5,
+      "texte"        : "Qui était le premier président du Sénégal ?",
+      "choix"        : ["Abdou Diouf", "Léopold Sédar Senghor", "Macky Sall", "Abdoulaye Wade"],
+      "bonneReponse" : "Léopold Sédar Senghor",
+      "explication"  : "Léopold Sédar Senghor était le premier président du Sénégal.",
+      "theme"        : "L'indépendance",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 6,
+      "texte"        : "Combien de couleurs a le drapeau du Sénégal ?",
+      "choix"        : ["2", "3", "4", "5"],
+      "bonneReponse" : "3",
+      "explication"  : "Le drapeau du Sénégal a trois couleurs : vert, jaune et rouge.",
+      "theme"        : "Le drapeau",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 7,
+      "texte"        : "Qu'est-ce qu'une ethnie ?",
+      "choix"        : [
+        "Un groupe de familles d'un même village",
+        "Un groupe de personnes partageant une même culture et langue",
+        "Un ancien royaume",
+        "Un ensemble de clans ennemis"
+      ],
+      "bonneReponse" : "Un groupe de personnes partageant une même culture et langue",
+      "explication"  : "L'ethnie est un groupe d'individus qui partagent une même culture, une même langue et une même histoire.",
+      "theme"        : "Ethnie et société",
+      "niveau"       : "Difficile"
+    },
+    {
+      "id"           : 8,
+      "texte"        : "Qui était le Damel du Cayor ?",
+      "choix"        : ["El Hadj Omar Tall", "Aline Sitoé Diatta", "Lat Dior", "Cheikh Ahmadou Bamba"],
+      "bonneReponse" : "Lat Dior",
+      "explication"  : "Lat Dior était le Damel du Cayor, mort en 1886 en résistant à la colonisation.",
+      "theme"        : "Les résistants",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 9,
+      "texte"        : "Combien de mois y a-t-il dans une année ?",
+      "choix"        : ["10", "11", "12", "13"],
+      "bonneReponse" : "12",
+      "explication"  : "Une année comporte 12 mois, de janvier à décembre.",
+      "theme"        : "Mesurer le temps",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 10,
+      "texte"        : "Qu'est-ce qu'un vestige du passé ?",
+      "choix"        : [
+        "Un objet neuf du marché",
+        "Un lieu ou monument ancien qui a traversé le temps",
+        "Une activité moderne",
+        "Une cérémonie d'aujourd'hui"
+      ],
+      "bonneReponse" : "Un lieu ou monument ancien qui a traversé le temps",
+      "explication"  : "Les cimetières, champs de bataille, mosquées et lieux de culte anciens sont des vestiges du passé.",
+      "theme"        : "Les vestiges",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 11,
+      "texte"        : "Combien d'heures y a-t-il dans un jour ?",
+      "choix"        : ["12", "20", "24", "30"],
+      "bonneReponse" : "24",
+      "explication"  : "Un jour comporte 24 heures.",
+      "theme"        : "Mesurer le temps",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 12,
+      "texte"        : "Combien de semaines y a-t-il dans un mois ?",
+      "choix"        : ["2", "3", "4", "5"],
+      "bonneReponse" : "4",
+      "explication"  : "Un mois comporte environ 4 semaines.",
+      "theme"        : "Mesurer le temps",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 13,
+      "texte"        : "Quel symbole se trouve au centre du drapeau du Sénégal ?",
+      "choix"        : ["Un lion", "Une étoile verte", "Une carte du Sénégal", "Un croissant"],
+      "bonneReponse" : "Une étoile verte",
+      "explication"  : "Au centre du drapeau du Sénégal se trouve une étoile verte à cinq branches.",
+      "theme"        : "Le drapeau",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 14,
+      "texte"        : "Comment appelle-t-on un ensemble de familles ayant le même ancêtre ?",
+      "choix"        : ["Un village", "Un clan", "Une ethnie", "Un royaume"],
+      "bonneReponse" : "Un clan",
+      "explication"  : "Un clan est un ensemble de familles qui partagent le même ancêtre.",
+      "theme"        : "Ethnie et société",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 15,
+      "texte"        : "Qu'est-ce qu'un siècle ?",
+      "choix"        : ["10 ans", "50 ans", "100 ans", "1000 ans"],
+      "bonneReponse" : "100 ans",
+      "explication"  : "Un siècle est une période de 100 ans.",
+      "theme"        : "Mesurer le temps",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 16,
+      "texte"        : "De quelle région venait Aline Sitoé Diatta ?",
+      "choix"        : ["Dakar", "Saint-Louis", "Cabrousse (Casamance)", "Thiès"],
+      "bonneReponse" : "Cabrousse (Casamance)",
+      "explication"  : "Aline Sitoé Diatta était une résistante originaire de Cabrousse en Casamance.",
+      "theme"        : "Les résistants",
+      "niveau"       : "Difficile"
+    },
+    {
+      "id"           : 17,
+      "texte"        : "Quel chef religieux a fondé la ville de Touba ?",
+      "choix"        : ["Lat Dior", "El Hadj Omar Tall", "Cheikh Ahmadou Bamba", "Blaise Diagne"],
+      "bonneReponse" : "Cheikh Ahmadou Bamba",
+      "explication"  : "Cheikh Ahmadou Bamba est le fondateur du mouridisme et de la ville sainte de Touba.",
+      "theme"        : "Les résistants",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 18,
+      "texte"        : "Qu'est-ce que la colonisation ?",
+      "choix"        : [
+        "L'aide d'un pays à un autre",
+        "La domination d'un peuple par un autre peuple étranger",
+        "L'échange commercial entre pays",
+        "La construction de routes et d'écoles"
+      ],
+      "bonneReponse" : "La domination d'un peuple par un autre peuple étranger",
+      "explication"  : "La colonisation est le fait pour un pays étranger de dominer et de contrôler un autre peuple.",
+      "theme"        : "L'indépendance",
+      "niveau"       : "Difficile"
+    },
+    {
+      "id"           : 19,
+      "texte"        : "Qu'est-ce qu'un document historique ?",
+      "choix"        : [
+        "Un livre de mathématiques",
+        "Un écrit ou objet qui témoigne du passé",
+        "Un journal d'aujourd'hui",
+        "Un cahier scolaire"
+      ],
+      "bonneReponse" : "Un écrit ou objet qui témoigne du passé",
+      "explication"  : "Un document historique est un écrit, une photo ou un objet qui permet de connaître le passé.",
+      "theme"        : "Les vestiges",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 20,
+      "texte"        : "De quelle couleur est la bande de gauche du drapeau du Sénégal ?",
+      "choix"        : ["Rouge", "Jaune", "Verte", "Bleue"],
+      "bonneReponse" : "Verte",
+      "explication"  : "Le drapeau du Sénégal est composé de trois bandes : verte à gauche, jaune au centre et rouge à droite.",
+      "theme"        : "Le drapeau",
+      "niveau"       : "Facile"
+    }
+  ]
+}

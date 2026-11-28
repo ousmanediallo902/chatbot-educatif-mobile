@@ -1,0 +1,16 @@
+.\adb devices
+.\adb shell mkdir -p /sdcard/models
+.\adb push "D:\sujetmemoire\AppMobile - llamacpp\flutter_application_1\lib\llm\llama-3.2-1b-instruct-q4_k_m.gguf" /sdcard/models/
+.\adb shell ls -lh /sdcard/models/
+
+
+//flutter build apk --release
+Compiler votre application Flutter ;
+Compiler également les parties Android natives de votre application ;
+Intégrer les ressources nécessaires ;
+Générer une version Release, c’est-à-dire destinée à la distribution et non au développement ;
+Produire un fichier APK installable sur Android.
+
+Le fichier généré se trouve généralement ici :
+
+build/app/outputs/flutter-apk/app-release.apk

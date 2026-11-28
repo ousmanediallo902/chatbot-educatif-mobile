@@ -1,0 +1,192 @@
+{
+  "titre"   : "QCM IST — CE1",
+  "matiere" : "IST",
+  "classe"  : "CE1",
+  "questions" : [
+    {
+      "id"           : 1,
+      "texte"        : "De combien de parties est composée la plante ?",
+      "choix"        : ["2", "3", "4", "5"],
+      "bonneReponse" : "3",
+      "explication"  : "La plante est composée de trois parties : la tige, les racines et le feuillage.",
+      "theme"        : "La plante",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 2,
+      "texte"        : "Que permettent les racines à la plante ?",
+      "choix"        : [
+        "De respirer",
+        "De se nourrir et de se tenir au sol",
+        "De produire des fleurs",
+        "De pousser vers le haut"
+      ],
+      "bonneReponse" : "De se nourrir et de se tenir au sol",
+      "explication"  : "Les racines nourrissent la plante et la retiennent au sol.",
+      "theme"        : "La plante",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 3,
+      "texte"        : "Combien de parties comporte le corps humain ?",
+      "choix"        : ["2", "3", "4", "5"],
+      "bonneReponse" : "3",
+      "explication"  : "Le corps humain comprend trois parties : la tête, le tronc et les membres.",
+      "theme"        : "Corps humain",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 4,
+      "texte"        : "Comment appelle-t-on un animal qui mange de tout ?",
+      "choix"        : ["Herbivore", "Carnivore", "Granivore", "Omnivore"],
+      "bonneReponse" : "Omnivore",
+      "explication"  : "L'omnivore se nourrit de tous les aliments.",
+      "theme"        : "Régimes alimentaires",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 5,
+      "texte"        : "Quel animal est un herbivore ?",
+      "choix"        : ["Le lion", "Le chien", "Le mouton", "Le pangolin"],
+      "bonneReponse" : "Le mouton",
+      "explication"  : "Le mouton, la chèvre et le cheval sont des herbivores.",
+      "theme"        : "Régimes alimentaires",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 6,
+      "texte"        : "Par quoi les poissons respirent-ils ?",
+      "choix"        : ["Par les poumons", "Par les feuilles", "Par les branchies", "Par la peau"],
+      "bonneReponse" : "Par les branchies",
+      "explication"  : "Les poissons respirent grâce à des organes appelés branchies.",
+      "theme"        : "La respiration",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 7,
+      "texte"        : "Par quoi les plantes respirent-elles ?",
+      "choix"        : ["Par les racines", "Par les feuilles", "Par la tige", "Par les fleurs"],
+      "bonneReponse" : "Par les feuilles",
+      "explication"  : "Les plantes respirent par leurs feuilles.",
+      "theme"        : "La respiration",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 8,
+      "texte"        : "Quel combustible est gazeux ?",
+      "choix"        : ["Le charbon de bois", "Le bois", "Le pétrole", "Le gaz butane"],
+      "bonneReponse" : "Le gaz butane",
+      "explication"  : "Le gaz butane est un combustible gazeux très inflammable.",
+      "theme"        : "Les combustibles",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 9,
+      "texte"        : "Quel appareil sert à mesurer la température ?",
+      "choix"        : ["La radio", "Le thermomètre", "La lampe-tempête", "Le téléphone"],
+      "bonneReponse" : "Le thermomètre",
+      "explication"  : "Le thermomètre est un appareil qui sert à mesurer la température.",
+      "theme"        : "Les appareils",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 10,
+      "texte"        : "Que donne la chlorophylle aux feuilles ?",
+      "choix"        : ["Leur forme", "Leur couleur verte", "Leur odeur", "Leur solidité"],
+      "bonneReponse" : "Leur couleur verte",
+      "explication"  : "La chlorophylle donne aux feuilles leur couleur verte.",
+      "theme"        : "La plante",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 11,
+      "texte"        : "Comment appelle-t-on un animal qui mange des insectes ?",
+      "choix"        : ["Herbivore", "Carnivore", "Insectivore", "Omnivore"],
+      "bonneReponse" : "Insectivore",
+      "explication"  : "L'insectivore est un animal qui se nourrit principalement d'insectes.",
+      "theme"        : "Régimes alimentaires",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 12,
+      "texte"        : "Quelle partie de la plante fabrique les graines ?",
+      "choix"        : ["La racine", "La tige", "La feuille", "Le fruit"],
+      "bonneReponse" : "Le fruit",
+      "explication"  : "Le fruit est la partie de la plante qui contient et protège les graines.",
+      "theme"        : "La plante",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 13,
+      "texte"        : "Combien de sens possède l'être humain ?",
+      "choix"        : ["3", "4", "5", "6"],
+      "bonneReponse" : "5",
+      "explication"  : "L'être humain possède cinq sens : la vue, l'ouïe, l'odorat, le goût et le toucher.",
+      "theme"        : "Corps humain",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 14,
+      "texte"        : "Comment appelle-t-on l'eau à l'état solide ?",
+      "choix"        : ["La vapeur", "La glace", "La rosée", "La pluie"],
+      "bonneReponse" : "La glace",
+      "explication"  : "L'eau à l'état solide s'appelle la glace. Elle se forme quand la température est très basse.",
+      "theme"        : "L'eau et ses états",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 15,
+      "texte"        : "Quelle partie du corps humain sert à voir ?",
+      "choix"        : ["Les oreilles", "Le nez", "Les yeux", "La bouche"],
+      "bonneReponse" : "Les yeux",
+      "explication"  : "Les yeux sont les organes de la vue. Ils permettent de voir.",
+      "theme"        : "Corps humain",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 16,
+      "texte"        : "Par quoi les êtres humains respirent-ils ?",
+      "choix"        : ["Par les branchies", "Par les poumons", "Par les feuilles", "Par la peau"],
+      "bonneReponse" : "Par les poumons",
+      "explication"  : "Les êtres humains et les mammifères respirent grâce à leurs poumons.",
+      "theme"        : "La respiration",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 17,
+      "texte"        : "Quel animal est carnivore ?",
+      "choix"        : ["La vache", "Le cheval", "Le lion", "Le lapin"],
+      "bonneReponse" : "Le lion",
+      "explication"  : "Le lion est un carnivore : il se nourrit uniquement de viande.",
+      "theme"        : "Régimes alimentaires",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 18,
+      "texte"        : "Quel combustible est liquide ?",
+      "choix"        : ["Le bois", "Le charbon", "Le pétrole", "Le gaz butane"],
+      "bonneReponse" : "Le pétrole",
+      "explication"  : "Le pétrole est un combustible liquide extrait du sous-sol.",
+      "theme"        : "Les combustibles",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 19,
+      "texte"        : "Quelle partie de la plante transporte la sève ?",
+      "choix"        : ["La racine", "La tige", "La fleur", "Le fruit"],
+      "bonneReponse" : "La tige",
+      "explication"  : "La tige est comme un tuyau : elle transporte la sève des racines vers les feuilles.",
+      "theme"        : "La plante",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 20,
+      "texte"        : "Quel type d'aliment protège le corps contre les maladies ?",
+      "choix"        : ["Les aliments énergétiques", "Les aliments protecteurs", "Les aliments de force", "Les graisses"],
+      "bonneReponse" : "Les aliments protecteurs",
+      "explication"  : "Les légumes et les fruits sont des aliments protecteurs qui renforcent le corps contre les maladies.",
+      "theme"        : "La nutrition",
+      "niveau"       : "Moyen"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Android NDK",
+            "includePath": [
+                "${workspaceFolder}/android/app/src/main/cpp/**",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/include",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/src",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/include",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/src",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/common",
+                "${workspaceFolder}/android/app/src/main/cpp/llama.cpp/ggml/include",
+                "C:/Users/DELL/AppData/Local/Android/Sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include",
+                "C:/Users/DELL/AppData/Local/Android/Sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/android"
+            ],
+            "defines": [
+                "ANDROID",
+                "__ANDROID_API__=24"
+            ],
+            "compilerPath": "C:/Users/DELL/AppData/Local/Android/Sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-clang-x64"
+        }
+    ],
+    "version": 4
+}

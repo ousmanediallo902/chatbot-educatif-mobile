@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341793311887",
+    "project_id": "backoffice-edu",
+    "storage_bucket": "backoffice-edu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341793311887:android:ef566985dbe39cb4e1f4fa",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyIPkBh7PZenoq2tUWS1tKUjdyjoX21uU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

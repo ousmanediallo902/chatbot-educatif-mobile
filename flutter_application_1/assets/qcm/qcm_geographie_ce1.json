@@ -1,0 +1,202 @@
+{
+  "titre"   : "QCM Géographie — CE1",
+  "matiere" : "Géographie",
+  "classe"  : "CE1",
+  "questions" : [
+    {
+      "id"           : 1,
+      "texte"        : "Vers quel point cardinal le soleil se lève-t-il le matin ?",
+      "choix"        : ["Nord", "Sud", "Est", "Ouest"],
+      "bonneReponse" : "Est",
+      "explication"  : "Le matin, le soleil apparaît à l'Est et le soir il disparaît à l'Ouest.",
+      "theme"        : "Points cardinaux",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 2,
+      "texte"        : "Comment s'appelle le mouvement de la Terre qui tourne sur elle-même ?",
+      "choix"        : ["Révolution", "Rotation", "Translation", "Oscillation"],
+      "bonneReponse" : "Rotation",
+      "explication"  : "La Terre tourne sur elle-même, ce mouvement s'appelle mouvement de rotation.",
+      "theme"        : "La Terre",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 3,
+      "texte"        : "Combien de temps dure le mouvement de rotation de la Terre ?",
+      "choix"        : ["1 heure", "1 jour", "1 mois", "1 an"],
+      "bonneReponse" : "1 jour",
+      "explication"  : "Le mouvement de rotation dure un jour.",
+      "theme"        : "La Terre",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 4,
+      "texte"        : "Quelle est la durée de la saison des pluies au Sénégal ?",
+      "choix"        : ["1 mois", "3 mois", "6 mois", "9 mois"],
+      "bonneReponse" : "3 mois",
+      "explication"  : "La saison des pluies (l'hivernage) dure trois mois.",
+      "theme"        : "Les saisons",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 5,
+      "texte"        : "Quel instrument indique toujours le Nord ?",
+      "choix"        : ["Le thermomètre", "La boussole", "La règle", "L'horloge"],
+      "bonneReponse" : "La boussole",
+      "explication"  : "La boussole indique toujours le Nord, de jour comme de nuit.",
+      "theme"        : "S'orienter",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 6,
+      "texte"        : "Comment appelle-t-on une petite élévation de terre au sommet arrondi ?",
+      "choix"        : ["Une montagne", "Un plateau", "Une colline", "Une dune"],
+      "bonneReponse" : "Une colline",
+      "explication"  : "La colline est une petite élévation de terre au sommet arrondi.",
+      "theme"        : "Le relief",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 7,
+      "texte"        : "Comment appelle-t-on un grand cours d'eau qui se jette dans la mer ?",
+      "choix"        : ["Un ruisseau", "Une rivière", "Un fleuve", "Un marigot"],
+      "bonneReponse" : "Un fleuve",
+      "explication"  : "Un fleuve est un grand cours d'eau qui se jette dans la mer.",
+      "theme"        : "L'eau",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 8,
+      "texte"        : "Qu'est-ce qu'un plan ?",
+      "choix"        : [
+        "Une carte du monde",
+        "La représentation d'un objet vue de dessus",
+        "Un dessin en relief",
+        "Une photo aérienne"
+      ],
+      "bonneReponse" : "La représentation d'un objet vue de dessus",
+      "explication"  : "Le plan d'un objet est la représentation graphique de cet objet vue de dessus.",
+      "theme"        : "Le plan",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 9,
+      "texte"        : "Où apparaît toujours l'étoile polaire ?",
+      "choix"        : ["Au Sud", "À l'Est", "À l'Ouest", "Au Nord"],
+      "bonneReponse" : "Au Nord",
+      "explication"  : "L'étoile polaire apparaît toujours au Nord et aide à s'orienter la nuit.",
+      "theme"        : "S'orienter",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 10,
+      "texte"        : "Pendant la saison sèche, quelle activité est dominante ?",
+      "choix"        : ["L'agriculture", "L'élevage", "Le commerce et la transformation", "La pêche"],
+      "bonneReponse" : "Le commerce et la transformation",
+      "explication"  : "Pendant la saison sèche, le commerce et la transformation dominent les activités.",
+      "theme"        : "Les saisons",
+      "niveau"       : "Difficile"
+    },
+    {
+      "id"           : 11,
+      "texte"        : "Combien de points cardinaux y a-t-il ?",
+      "choix"        : ["2", "3", "4", "6"],
+      "bonneReponse" : "4",
+      "explication"  : "Il y a quatre points cardinaux : le Nord, le Sud, l'Est et l'Ouest.",
+      "theme"        : "Points cardinaux",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 12,
+      "texte"        : "Comment s'appelle le mouvement de la Terre autour du Soleil ?",
+      "choix"        : ["Rotation", "Révolution", "Oscillation", "Inclinaison"],
+      "bonneReponse" : "Révolution",
+      "explication"  : "La Terre tourne autour du Soleil : ce mouvement s'appelle révolution ou translation.",
+      "theme"        : "La Terre",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 13,
+      "texte"        : "Combien de temps dure la révolution de la Terre autour du Soleil ?",
+      "choix"        : ["1 jour", "1 mois", "1 an", "10 ans"],
+      "bonneReponse" : "1 an",
+      "explication"  : "La Terre met un an (365 jours) pour faire le tour complet du Soleil.",
+      "theme"        : "La Terre",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 14,
+      "texte"        : "Comment appelle-t-on une grande étendue d'eau salée ?",
+      "choix"        : ["Un fleuve", "Un lac", "Une mer ou un océan", "Un marigot"],
+      "bonneReponse" : "Une mer ou un océan",
+      "explication"  : "La mer et l'océan sont de grandes étendues d'eau salée.",
+      "theme"        : "L'eau",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 15,
+      "texte"        : "Vers quel point cardinal le soleil se couche-t-il le soir ?",
+      "choix"        : ["Nord", "Sud", "Est", "Ouest"],
+      "bonneReponse" : "Ouest",
+      "explication"  : "Le soir, le soleil disparaît à l'Ouest.",
+      "theme"        : "Points cardinaux",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 16,
+      "texte"        : "Comment appelle-t-on une rivière qui se jette dans un fleuve ?",
+      "choix"        : ["Un ruisseau", "Un marigot", "Un affluent", "Un lac"],
+      "bonneReponse" : "Un affluent",
+      "explication"  : "Un affluent est une rivière qui se jette dans un fleuve.",
+      "theme"        : "L'eau",
+      "niveau"       : "Difficile"
+    },
+    {
+      "id"           : 17,
+      "texte"        : "Combien de saisons y a-t-il au Sénégal ?",
+      "choix"        : ["1", "2", "3", "4"],
+      "bonneReponse" : "2",
+      "explication"  : "Au Sénégal, il y a deux saisons : la saison des pluies (hivernage) et la saison sèche.",
+      "theme"        : "Les saisons",
+      "niveau"       : "Facile"
+    },
+    {
+      "id"           : 18,
+      "texte"        : "Qu'est-ce qu'une plaine ?",
+      "choix"        : [
+        "Une élévation de terre au sommet plat",
+        "Une grande étendue de terre plate et basse",
+        "Une haute montagne",
+        "Un creux dans le sol"
+      ],
+      "bonneReponse" : "Une grande étendue de terre plate et basse",
+      "explication"  : "La plaine est une grande étendue de terre plate et peu élevée.",
+      "theme"        : "Le relief",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 19,
+      "texte"        : "Comment appelle-t-on une grande étendue de terre surélevée et plate ?",
+      "choix"        : ["Une colline", "Une montagne", "Un plateau", "Une plaine"],
+      "bonneReponse" : "Un plateau",
+      "explication"  : "Le plateau est une grande étendue de terrain élevé dont le sommet est plat.",
+      "theme"        : "Le relief",
+      "niveau"       : "Moyen"
+    },
+    {
+      "id"           : 20,
+      "texte"        : "Qu'est-ce qu'une carte géographique ?",
+      "choix"        : [
+        "Un dessin d'un objet",
+        "La représentation réduite d'un territoire",
+        "Une photo du ciel",
+        "Un plan d'une maison"
+      ],
+      "bonneReponse" : "La représentation réduite d'un territoire",
+      "explication"  : "La carte géographique est une représentation réduite d'un pays, d'un continent ou du monde.",
+      "theme"        : "Le plan",
+      "niveau"       : "Moyen"
+    }
+  ]
+}
